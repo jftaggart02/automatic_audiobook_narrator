@@ -1,0 +1,5 @@
+/.mypy_cache
+/.gradio
+/__pycache__
+/scratch
+/server_files

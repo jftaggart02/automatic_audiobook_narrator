@@ -1,0 +1,26 @@
+[
+    {
+        "speaker": "Narrator",
+        "quote": "A Short Example"
+    },
+    {
+        "speaker": "Josh",
+        "quote": "Hello,"
+    },
+    {
+        "speaker": "Narrator",
+        "quote": "Josh said."
+    },
+    {
+        "speaker": "Josh",
+        "quote": "It's nice to meet you."
+    },
+    {
+        "speaker": "James",
+        "quote": "It's nice to meet you, too,"
+    },
+    {
+        "speaker": "Narrator",
+        "quote": "James replied."
+    }
+]
