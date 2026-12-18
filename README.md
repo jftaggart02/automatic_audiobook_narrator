@@ -37,7 +37,7 @@ pip install gradio groq
 
 Clone the repo
 ```
-git clone https://gitlab.com/jftaggart02/automatic_audiobook_narrator.git
+git clone https://github.com/jftaggart02/automatic_audiobook_narrator.git
 ```
 
 ## Usage
